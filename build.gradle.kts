@@ -14,7 +14,7 @@ plugins {
     `maven-publish`
     signing
     id("com.github.spotbugs") version "6.5.13"
-    id("org.owasp.dependencycheck") version "13.0.0"
+    id("org.owasp.dependencycheck") version "13.1.0"
 }
 
 group = "name.jurgenei"
